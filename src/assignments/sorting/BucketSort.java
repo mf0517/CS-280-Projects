@@ -7,7 +7,9 @@ package assignments.sorting;
  * Take each item out of the bucket, maintains a runtime complexity of O(M+N)
  */
 public class BucketSort extends SortingAlgorithm<Integer> {
-
+    /**
+     * Constructs a new BucketSort instance.
+     */
     public BucketSort(){}
 
     public void sort(Integer[] array)
@@ -15,7 +17,7 @@ public class BucketSort extends SortingAlgorithm<Integer> {
         /**
          * Sorts the array using bucketsort
          * 
-         * @param array the array to be sorted
+         * @param the array to be sorted
          */
         int minimumIndex = array[0];
         int maximumIndex = array[0];

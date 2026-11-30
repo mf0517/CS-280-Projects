@@ -1,3 +1,4 @@
+import assignments.algorithms.GraphRepresentations;
 import assignments.datastructures.*;
 import assignments.sorting.*;
 
