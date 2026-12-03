@@ -49,7 +49,7 @@ public class Test {
         Vector.main(args);
         VectorSet.main(args);
         
-        PriorityDequeue.main(args);
+        PriorityDequeuer.main(args);
         PriorityEnqueuer.main(args);
         MinHeap.main(args);
         HashSet.main(args);
