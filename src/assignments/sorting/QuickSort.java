@@ -7,6 +7,12 @@ public class QuickSort<T extends Comparable<T>> extends SortingAlgorithm<T>  {
             quickSort(array, 0, array.length - 1);
         }
     }
+    /**
+     * 
+     * @param array the array to sort
+     * @param low the starting index
+     * @param high the ending index
+     */
     public void quickSort(T[] array, int low, int high)
     {
         if(low < high)
@@ -19,6 +25,13 @@ public class QuickSort<T extends Comparable<T>> extends SortingAlgorithm<T>  {
             quickSort(array,pi+1,high);
         }
     }
+    /**
+     * 
+     * @param array the array to partition
+     * @param low the starting index
+     * @param high the ending index
+     * @return the final index of the pivot
+     */
     private int partition(T[] array, int low, int high)
     {
         T pivot = array[high];
@@ -41,7 +54,10 @@ public class QuickSort<T extends Comparable<T>> extends SortingAlgorithm<T>  {
 
         return i+1;
     }
-
+    /**
+     * Run validation
+     * @param args command-line args
+     */
     public static void main(String[] args) {
         SortingAlgorithm.validate(new QuickSort<>());
         System.out.println("Quick sort passes all tests");

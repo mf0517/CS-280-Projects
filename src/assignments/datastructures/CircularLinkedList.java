@@ -30,6 +30,8 @@ public class CircularLinkedList<T> implements List<T>,Queue<T>, Iterable<T>{
 
     /**
      * Checks if the list is empty.
+     * Check if the queue is empty.
+     * @return true iff the queue has no more items
      */
     public boolean isEmpty() {
         return tail == null;
@@ -37,17 +39,27 @@ public class CircularLinkedList<T> implements List<T>,Queue<T>, Iterable<T>{
 
     /**
      * This is implementing my queue methods
+     * Add an item to the queue.
+     * @param value - the value to add
      */
     public void enqueue(T value)
     {
         this.insert(size, value);
     }
-
+    /**
+     * Remove an item from the queue. Pre-condition: the queue is not empty.
+     * @return the item which has been in the queue the longest
+     * 
+     */
     public T dequeue()
     {
         return this.delete(0);
     }
-
+    /**
+     * Report the next item to be removed from the queue. Pre-condition: the queue is not empty.
+     * @return the next value to be dequeued
+     * 
+     */
     public T peek()
     {
         return getHead().data;
@@ -200,7 +212,8 @@ public class CircularLinkedList<T> implements List<T>,Queue<T>, Iterable<T>{
      * Main method for testing list functionality.
      */
     public static void main(String[] args) {
-        List.validate(new CircularLinkedList<>());        
+        List.validate(new CircularLinkedList<>()); 
+        Queue.validate(new CircularLinkedList<>());       
         CircularLinkedList<Integer> list = new CircularLinkedList<>();
         for (int i = 0; i < 5; i++) {
             Iterator<Integer> iter = list.iterator();

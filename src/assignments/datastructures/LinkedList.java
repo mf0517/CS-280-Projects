@@ -150,7 +150,11 @@ public class LinkedList<T> implements List<T>, Iterable<T>, Stack<T> {
      * Implementing Stack
      * 
      */
-
+    /**
+     * Check if the stack is empty.
+     * @return true iff the stack has no more items
+     * 
+     */
     public boolean isEmpty()
     {
         if(head == null)
@@ -159,7 +163,11 @@ public class LinkedList<T> implements List<T>, Iterable<T>, Stack<T> {
         }
         return false;
     }
-
+    /**
+     * Report the next item to be removed from the stack. Pre-condition: the stack is not empty.
+     * @return the next value to be popped
+     * 
+     */
     public T peek()
     {
         if(isEmpty())
@@ -168,7 +176,11 @@ public class LinkedList<T> implements List<T>, Iterable<T>, Stack<T> {
         }
         return head.data;
     }
-
+    /**
+     * 
+     * Remove an item from the stack. Pre-condition: the stack is not empty.
+     * @return the last item to be added to the stack
+     */
     public T pop()
     {
         if(isEmpty())
@@ -183,7 +195,11 @@ public class LinkedList<T> implements List<T>, Iterable<T>, Stack<T> {
 
         return cursor;
     }
-
+    /**
+     * 
+     * 
+     * @param value the value to add
+     * Add an item to the stack.     */
     public void push(T value)
     {
         head = new Node(value, head);
@@ -215,6 +231,7 @@ public class LinkedList<T> implements List<T>, Iterable<T>, Stack<T> {
      */
     public static void main(String[] args) {
         List.validate(new LinkedList<>());
+        Stack.validate(new LinkedList<>());
         //Test iterator.
         LinkedList<Integer> list = new LinkedList<>();
         for(int i = 0; i < 5; i++)
